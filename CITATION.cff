@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Jika memakai kode ini, mohon sitasi sebagai berikut."
+title: "Prediksi Churn E-Commerce Bebas Kebocoran: Optimasi Bayesian, Strategi Ketidakseimbangan Kelas, dan SHAP — kode dan hasil eksperimen"
+type: software
+authors:
+  - family-names: Setiawan
+    given-names: Agus
+    email: agus_setiawan@uniska-bjm.ac.id
+    affiliation: "Universitas Islam Kalimantan Muhammad Arsyad Al Banjari"
+  - family-names: Rahman
+    given-names: Aulia
+    email: auliyarahmankom@uniska-bjm.ac.id
+    affiliation: "Universitas Islam Kalimantan Muhammad Arsyad Al Banjari"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-06"
